@@ -1,0 +1,41 @@
+{
+    "name": "smspoh/laravel-notification",
+    "description": "Laravel Notification channel for SmsPoh backed by Laravel's HTTP client.",
+    "keywords": ["laravel", "notification", "sms", "smspoh", "myanmar"],
+    "license": "MIT",
+    "type": "library",
+    "require": {
+        "php": "^8.2",
+        "illuminate/http": "^10.0|^11.0|^12.0|^13.0",
+        "illuminate/notifications": "^10.0|^11.0|^12.0|^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0|^9.0|^10.0|^11.0",
+        "phpunit/phpunit": "^10.0|^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "SmsPoh\\LaravelNotification\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "SmsPoh\\LaravelNotification\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "SmsPoh\\LaravelNotification\\SmsPohServiceProvider"
+            ]
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
